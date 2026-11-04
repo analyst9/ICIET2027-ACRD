@@ -1,8 +1,7 @@
 # Advise, Clarify, Retrieve or Defer — reproducibility package
 
 Code, prompts, scenarios, planner, evaluation code and model outputs for the paper
-*"Advise, Clarify, Retrieve or Defer: A Decision-Theoretic Framework for LLM-Based
-Academic Advising on Course Selection"* (submitted to IEEE ICIET 2027).
+*"Ask First or Answer Now? A Decision-Theoretic Study of Advise, Clarify, Retrieve and Defer in LLM Course Advising"* (submitted to IEEE ICIET 2027).
 
 Everything needed to **recompute every number in the paper offline** is included.
 No API key and no payment are needed for that. Re-running the language-model
